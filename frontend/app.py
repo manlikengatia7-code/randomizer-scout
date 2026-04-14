@@ -20,7 +20,7 @@ if str(project_root) not in sys.path:
     sys.path.insert(0, str(project_root))
 
 # Import backend modules as a clean package
-# ✅ IMPORTANT: All backend imports are pure Python (no Streamlit)
+# : All backend imports are pure Python (no Streamlit)
 # This is safe to call from any context
 from backend import (
     load_data,
