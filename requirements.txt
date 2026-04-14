@@ -1,0 +1,23 @@
+# Core
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# App Framework
+streamlit
+
+# Stats / Analysis
+scipy
+scikit-learn
+
+# Utilities
+python-dateutil
+pytz
+
+# Optional (nice for later)
+openpyxl      # Excel export
+fpdf          # PDF player reports
